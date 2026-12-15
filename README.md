@@ -1,5 +1,17 @@
 # Archivo municipal: backend y OCR
 
+> **Proyecto de prácticas preprofesionales** · Municipalidad Distrital de San José (Lambayeque, Perú) · Ago.–Nov. 2026 · Equipo de 4 · Frontend: [archivo_frontend](https://github.com/Tade17/archivo_frontend)
+
+**Sistema de Búsqueda y Gestión del Archivo Municipal.** Registra expedientes con su ubicación física (estante, archivador, folder), digitaliza documentos, permite buscar dentro del texto de los escaneos gracias al OCR y controla los préstamos con fecha de devolución. El área de TI de la municipalidad validó el sistema.
+
+**Stack:** Java 17 · Spring Boot · Spring Security (JWT + BCrypt) · Spring Data JPA · Flyway · PostgreSQL 17 · microservicio OCR en Python (FastAPI + RapidOCR) · Docker Compose · Swagger
+
+**Mi aporte:** backend en capas con autenticación JWT, permisos por rol, auditoría automática con Spring AOP y almacenamiento de archivos; búsqueda sin tildes y dentro del texto (PostgreSQL unaccent + full-text en español); integración del servicio OCR con cola y reintentos; despliegue con Docker Compose, pruebas automatizadas y documentación.
+
+---
+
+## Guía de instalación local
+
 API del archivo digital de la Municipalidad Distrital de San José. Gestiona expedientes, archivos, usuarios y búsqueda por contenido. Los PDF adjuntos permanecen separados; las imágenes se unen en un PDF en el orden elegido y el OCR se ejecuta automáticamente después de guardar.
 
 Esta guía es para **desarrollo local**. Necesitas también [archivo_frontend](https://github.com/Tade17/archivo_frontend).
