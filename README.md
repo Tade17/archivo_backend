@@ -8,6 +8,12 @@
 
 **Mi aporte:** backend en capas con autenticación JWT, permisos por rol, auditoría automática con Spring AOP y almacenamiento de archivos; búsqueda sin tildes y dentro del texto (PostgreSQL unaccent + full-text en español); integración del servicio OCR con cola y reintentos; despliegue con Docker Compose, pruebas automatizadas y documentación.
 
+### Capturas
+
+| Resultado del OCR: PDF buscable con resaltado | API documentada con Swagger |
+|---|---|
+| ![Documento digitalizado con búsqueda dentro del texto reconocido por OCR](docs/archivo-ocr-busqueda.jpg) | ![Documentación de la API en Swagger](docs/archivo-swagger.jpg) |
+
 ---
 
 ## Guía de instalación local
